@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#ff4d6d" />
   <title>💖 Feliz 14 de febrero, Bea</title>
   <style>
+    
     :root{
       --bg1:#0b1020;
       --bg2:#2a0b2a;
@@ -126,10 +127,16 @@
       background: #fff;
       color:#1b1b1b;
       box-shadow: 0 30px 90px rgba(0,0,0,.55);
-      overflow:hidden;
+
+      /* ✅ esto es lo importante para iPhone */
+      max-height: 85vh;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+
       padding: 18px;
       animation: paperIn .35s ease forwards;
     }
+
     @keyframes paperIn{
       from{ transform: translateY(18px) scale(.98); opacity:0; }
       to{ transform: translateY(0) scale(1); opacity:1; }
@@ -217,7 +224,7 @@
       </p>
 
       <div style="text-align:center; margin-top:15px;">
-       <img src="bea.jpeg" alt="Bea" style="max-width:100%; border-radius:12px;">
+       <img src="bea.jpeg" alt="Bea" style="max-width:90%; width:100%; height:auto; border-radius:12px;">
       </div>
       
       <div style="text-align:right; margin-top:10px;">
