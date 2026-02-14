@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#ff4d6d" />
+  <title>💖 Feliz 14 de febrero, Bea</title>
+  <style>
+    :root{
+      --bg1:#0b1020;
+      --bg2:#2a0b2a;
+      --card:#ffffff10;
+      --text:#ffffff;
+      --muted:#ffffffcc;
+      --accent:#ff4d6d;
+      --accent2:#ffb3c1;
+      --shadow: 0 24px 60px rgba(0,0,0,.45);
+      --radius: 22px;
+    }
+    *{ box-sizing:border-box; }
+    html,body{ height:100%; }
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color:var(--text);
+      overflow:hidden;
+      background:
+        radial-gradient(1200px 600px at 15% 15%, #ff4d6d25, transparent 55%),
+        radial-gradient(1000px 700px at 85% 25%, #b5179e25, transparent 55%),
+        radial-gradient(900px 700px at 50% 90%, #4cc9f025, transparent 55%),
+        linear-gradient(140deg, var(--bg1), var(--bg2));
+    }
+    .wrap{
+      position:relative;
+      height:100%;
+      display:grid;
+      place-items:center;
+      padding:18px;
+    }
+    .card{
+      width:min(560px, 94vw);
+      background: linear-gradient(180deg, rgba(255,255,255,.14), rgba(255,255,255,.06));
+      border:1px solid rgba(255,255,255,.18);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+      overflow:hidden;
+      position:relative;
+      animation: pop .9s cubic-bezier(.2,.9,.2,1) both;
+    }
+    @keyframes pop{
+      0%{ transform: scale(.92); opacity:0; }
+      100%{ transform: scale(1); opacity:1; }
+    }
+    .shine{
+      position:absolute; inset:-80px;
+      background: linear-gradient(115deg,
+        transparent 0%,
+        rgba(255,255,255,.08) 35%,
+        rgba(255,255,255,.22) 45%,
+        rgba(255,255,255,.08) 55%,
+        transparent 80%);
+      transform: translateX(-40%) rotate(8deg);
+      animation: sweep 3.2s ease-in-out infinite;
+      pointer-events:none;
+    }
+    @keyframes sweep{
+      0%{ transform: translateX(-60%) rotate(8deg); opacity:.0;}
+      20%{ opacity:.35;}
+      50%{ transform: translateX(45%) rotate(8deg); opacity:.25;}
+      100%{ transform: translateX(60%) rotate(8deg); opacity:0;}
+    }
+    .top{
+      padding:26px 22px 14px;
+      text-align:center;
+    }
+    h1{
+      margin:14px 0 8px;
+      font-size: clamp(26px, 4.2vw, 40px);
+      line-height:1.05;
+    }
+    .sub{
+      margin:0 auto;
+      max-width: 44ch;
+      color: var(--muted);
+      font-size: 16px;
+      line-height:1.4;
+    }
+    .mid{
+      padding: 14px 18px 22px;
+      display:grid;
+      gap: 12px;
+    }
+    .actions{
+      display:flex;
+      justify-content:center;
+    }
+    button{
+      border:0;
+      cursor:pointer;
+      padding: 12px 16px;
+      border-radius: 999px;
+      font-weight:700;
+      color: #1b0b12;
+      background: linear-gradient(90deg, var(--accent2), var(--accent));
+      box-shadow: 0 14px 30px rgba(255,77,109,.28);
+    }
+    .footer{
+      padding: 0 18px 18px;
+      text-align:center;
+      color: rgba(255,255,255,.75);
+      font-size: 12.5px;
+    }
+    .modal{
+      position:fixed; inset:0;
+      display:none;
+      place-items:center;
+      padding:18px;
+      background: rgba(0,0,0,.55);
+      backdrop-filter: blur(6px);
+    }
+    .modal.open{ display:grid; }
+    .paper{
+      width:min(560px, 94vw);
+      border-radius: 22px;
+      background: #fff;
+      color:#1b1b1b;
+      box-shadow: 0 30px 90px rgba(0,0,0,.55);
+      overflow:hidden;
+      padding: 18px;
+      animation: paperIn .35s ease forwards;
+    }
+    @keyframes paperIn{
+      from{ transform: translateY(18px) scale(.98); opacity:0; }
+      to{ transform: translateY(0) scale(1); opacity:1; }
+    }
+    .paper h2{
+      margin-top:0;
+      color:#2a0b2a;
+    }
+    .paper p{
+      line-height:1.65;
+      font-size: 15.5px;
+    }
+    .sig{
+      margin-top: 16px;
+      font-weight: 800;
+      color:#b5179e;
+    }
+    .float{
+      position:fixed;
+      left:var(--x);
+      bottom:-20px;
+      width: var(--s);
+      height: var(--s);
+      opacity:.9;
+      transform: rotate(45deg);
+      animation: rise var(--d) linear infinite;
+      pointer-events:none;
+      background: var(--c);
+      border-radius: 20%;
+    }
+    .float::before,.float::after{
+      content:"";
+      position:absolute;
+      width:100%; height:100%;
+      background: var(--c);
+      border-radius:50%;
+    }
+    .float::before{ left:-50%; top:0; }
+    .float::after{ left:0; top:-50%; }
+    @keyframes rise{
+      0%{ transform: translateY(0) rotate(45deg); opacity:0; }
+      10%{ opacity:.85; }
+      100%{ transform: translateY(-120vh) rotate(45deg); opacity:0; }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="wrap">
+    <section class="card">
+      <div class="shine"></div>
+
+      <div class="top">
+        <h1>Feliz 14 de febrero, Bea 💖</h1>
+        <p class="sub">
+          Gracias por todo lo que vivimos juntos.
+        </p>
+      </div>
+
+      <div class="mid">
+        <div class="actions">
+          <button id="abrir">Abrir mi carta 💌</button>
+        </div>
+      </div>
+
+      <div class="footer">
+        Hecho por Tati ❤️
+      </div>
+    </section>
+  </main>
+
+  <section class="modal" id="modal">
+    <article class="paper">
+      <h2>Para ti, Bea 💗</h2>
+
+      <p>
+        <strong>4</strong> El amor es paciente y bondadoso. El amor no es celoso ni fanfarrón ni orgulloso.
+        <br><strong>5</strong> ni ofensivo. No exige que las cosas se hagan a su manera. No se irrita ni lleva un registro de las ofensas recibidas.
+        <br><strong>6</strong> No se alegra de la injusticia sino que se alegra cuando la verdad triunfa.
+        <br><strong>7</strong> El amor nunca se da por vencido, jamás pierde la fe, siempre tiene esperanzas y se mantiene firme en toda circunstancia.
+      </p>
+
+      <p class="sig">
+        No te digo siempre, pero: <strong>TE AMO</strong> ❤️
+      </p>
+
+      <div style="text-align:center; margin-top:15px;">
+       <img src="bea.jpeg" alt="Bea" style="max-width:100%; border-radius:12px;">
+      </div>
+      
+      <div style="text-align:right; margin-top:10px;">
+        <button onclick="document.getElementById('modal').classList.remove('open')">Cerrar</button>
+      </div>
+    </article>
+  </section>
+
+  <script>
+    const modal = document.getElementById('modal');
+    document.getElementById('abrir').addEventListener('click', () => modal.classList.add('open'));
+
+    function spawnHeart(){
+      const h = document.createElement('div');
+      h.className = 'float';
+      const x = Math.random() * 100;
+      const s = 10 + Math.random() * 16;
+      const d = 9 + Math.random() * 9;
+      const colors = ['#ff4d6d', '#ff758f', '#ffb3c1', '#ffd6e0'];
+      const c = colors[Math.floor(Math.random() * colors.length)];
+      h.style.setProperty('--x', x + 'vw');
+      h.style.setProperty('--s', s + 'px');
+      h.style.setProperty('--d', d + 's');
+      h.style.setProperty('--c', c);
+      document.body.appendChild(h);
+      setTimeout(() => h.remove(), d * 1000);
+    }
+    setInterval(spawnHeart, 500);
+  </script>
+
+</body>
+</html>
